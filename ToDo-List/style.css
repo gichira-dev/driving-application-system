@@ -1,0 +1,172 @@
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e6cfa7; /* beige background */
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+
+
+.container {
+    background-color: #1e1e1e;
+    padding: 25px;
+    border-radius: 10px;
+    width: 400px;
+    min-height:500px;
+
+    border: 2px solid #2f5eff;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#taskInput {
+    flex: 1;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+}
+
+#addBtn {
+    padding: 8px 15px;
+    background-color: #2f5eff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#addBtn:hover {
+    background-color: #1f45cc;
+}
+
+
+
+
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+
+
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+
+
+
+.task-item {
+    background-color: #2a2a2a;
+    padding: 10px;
+    margin-bottom: 10px;
+
+    border-radius: 5px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border: 1px solid #555;
+}
+
+
+
+.task-item span {
+    flex: 1;
+}
+
+
+
+.task-item div {
+    display: flex;
+    gap: 10px;
+}
+
+
+
+
+.task-item button:first-child {
+    background: none;
+    border: none;
+    color: #4da6ff;
+    cursor: pointer;
+}
+
+.task-item button:first-child:hover {
+    text-decoration: underline;
+}
+
+
+.task-item button:last-child {
+    background: none;
+    border: none;
+    color: red;
+    cursor: pointer;
+}
+
+.task-item button:last-child:hover {
+    text-decoration: underline;
+}
+
+
+
+
+#taskCounter {
+    margin-top: 15px;
+    width: 100%;
+    padding: 8px;
+
+    background-color: transparent;
+    border: none;
+    color: white;
+
+    border-top: 2px solid #2f5eff;
+
+    font-size: 16px;
+}
+
+#resetBtn {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+
+    background-color: red;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+#resetBtn:hover {
+    background-color: darkred;
+}
+
